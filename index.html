@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wanderer — A fantasy RPG for iPhone</title>
+<meta name="description" content="Explore a fantasy action RPG prototype built with Unity and 3D assets from Meshy.">
+<meta name="theme-color" content="#142a26">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f1e5;color:#182e29;font:17px/1.65 system-ui,sans-serif}header,footer{background:#142a26;color:#faf5e6}nav,section,footer>div,.hero{max-width:1280px;margin:auto;padding:0 5%}nav,footer>div{display:flex;align-items:center;gap:24px;padding-block:22px}a{color:inherit;text-underline-offset:4px}nav a{text-decoration:none;font-size:14px}nav a:hover,nav a:focus{color:#e9c67e}nav strong{margin-right:auto;display:flex;align-items:center;gap:12px;letter-spacing:.16em;font:small-caps 21px Georgia}svg{color:#e9c67e;width:32px}h1,h2,h3{font:normal clamp(40px,4vw,64px)/1.05 Georgia,serif;letter-spacing:-.045em;margin:15px 0 24px}h1{font-size:clamp(60px,7.8vw,105px)}h3{font-size:28px;margin:0 0 12px}p{max-width:63ch;margin:0 0 22px}.hero,.pair{display:grid;grid-template-columns:4fr 6fr;align-items:center;gap:5%}.hero{padding-block:4% 7%}.hero p{color:#d2ded4;max-width:35ch}.hero a{display:inline-block;color:#f1cc83;margin-top:8px}.tag{font:bold 12px/1.5 system-ui;letter-spacing:.17em;text-transform:uppercase;color:#87541f}.hero .tag,footer .tag{color:#f1cc83}img{width:100%;display:block}figure{margin:0;min-width:0}.hero>*{min-width:0}figcaption{font-size:14px;line-height:1.4;margin-top:10px}section{padding-block:clamp(48px,7vw,95px)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2%;margin-top:32px}.pair{grid-template-columns:55fr 45fr;border-block:1px solid #c6c1ad}.pair img,.hero img{box-shadow:7px 7px 0 #bd9754}.combat{background:#e8e4d5}.combat img,section img{cursor:zoom-in}button{font:inherit;color:inherit;cursor:pointer}figure button{border:0;background:none;padding:0;width:100%}dialog{max-width:96vw;padding:0;border:0;background:#142a26;color:white}dialog::backdrop{background:#081814e8}dialog img{max-height:83vh;width:auto;max-width:94vw}dialog button{border:0;background:none;padding:8px 16px}footer>div{justify-content:space-between;font-size:14px;flex-wrap:wrap}footer p{margin:0}
+@media(max-width:760px){nav{gap:14px}nav strong{font-size:18px}nav a{font-size:13px}nav a:last-child{display:none}.hero,.pair,.grid{grid-template-columns:1fr;gap:26px}.hero{padding-block:34px 52px}.pair figure{order:2}.hero p{max-width:none}body{font-size:16px}.grid figure{max-width:520px;margin:auto}}
+</style>
+<header>
+<nav><strong><svg viewBox="0 0 40 46" aria-hidden="true"><path d="M2 3L20 6 38 3V21Q38 34 20 44Q2 34 2 21Z" fill="none" stroke="currentColor" stroke-width="2"/><path fill="currentColor" d="M20 9L23 19 33 22 23 25 20 36 17 25 7 22 17 19Z"/></svg>Wanderer</strong><a href="#gear">Gear</a><a href="#combat">Combat</a><a href="#journal">Dev notes</a></nav>
+<div class="hero"><div><span class="tag">iPhone RPG &nbsp; / &nbsp; In development</span><h1>Wanderer</h1>
+<p>A knight on the road carries every weapon in plain sight. His stride, his guard and even the swing of his arms have to make room for the gear.</p>
+<a href="#gear">Explore the prototype ↓</a></div>
+<img src="images/meadow.jpg" width="1250" height="800" style="height:auto" alt="An armored knight running through a sunlit meadow"></div>
+</header>
+<main>
+<section id="gear"><span class="tag">01 &nbsp; / &nbsp; Equipment</span><h2>What the knight carries</h2>
+<p>The shield clips to the backpack. The sword slides into a scabbard at the hip. I want players to see their loadout change without opening a menu.</p>
+<div class="grid">
+<figure><img src="images/dawnward.jpg" alt="Armored knight with sword and shield"><figcaption>Dawnward · Layered plate armor</figcaption></figure>
+<figure><img src="images/crossing.jpg" alt="Rear view of the shield at the bridge"><figcaption>Sunpeak · Shield over the cape</figcaption></figure>
+<figure><img src="images/scabbard.jpg" alt="Greatsword strapped to the pack"><figcaption>Daybreak · Greatsword harness</figcaption></figure>
+</div></section>
+<div class="combat"><section id="combat"><span class="tag">02 &nbsp; / &nbsp; Combat</span><h2>Two fighting styles</h2>
+<p>Hold the shield up to face a target and circle it between cuts. The greatsword takes both hands and opens up a wider, slower swing.</p>
+<div class="grid">
+<figure><img src="images/slash.jpg" alt="Sword cutting across a straw dummy"><figcaption>One-handed cut</figcaption></figure>
+<figure><img src="images/guard.jpg" alt="Knight bracing behind the shield"><figcaption>Shield guard</figcaption></figure>
+<figure><img src="images/greatsword.jpg" alt="Knight striking with two hands"><figcaption>Heavy swing</figcaption></figure>
+</div></section></div>
+<section class="pair"><figure><img src="images/arena.jpg" alt="Round training ground framed by trees and a stone arch"></figure>
+<div><span class="tag">03 &nbsp; / &nbsp; The crossing</span><h2>Beyond the arch</h2><p>The first combat tests took place beside the bridge. In the current build, the path through the stone arch leads to a circular arena with room to practice footwork around the straw dummy.</p></div></section>
+<section id="journal"><span class="tag">04 &nbsp; / &nbsp; Developer’s journal</span><h2>From Meshy to Unity</h2>
+<p>I brought a rigged character from <a href="https://www.meshy.ai/">Meshy</a> into Unity and started with Mixamo animations. The first time I ran in heavy armor, the knight’s forearms clipped through his shoulder plates. I adjusted the elbow bend during the stride, then checked the run from both sides.</p>
+<p>I use ChatGPT to help write and refine the C# code. Next I want to test combat against a moving opponent and measure performance on iPhone.</p>
+</section></main>
+<footer><div><p>Unity 6 · URP · C# &nbsp; / &nbsp; Captured in the Unity Editor</p><a href="https://github.com/reklic/Wanderer">Project on GitHub ↗</a></div></footer>
+<dialog aria-label="Screenshot viewer"><img alt=""><button autofocus>Close ×</button></dialog>
+<script>
+const viewer=document.querySelector('dialog'),large=viewer.querySelector('img')
+for(const img of document.querySelectorAll('figure img')){
+ const open=document.createElement('button')
+ open.setAttribute('aria-label','Enlarge '+img.alt)
+ img.replaceWith(open)
+ open.append(img)
+ open.onclick=()=>{large.src=img.src;large.alt=img.alt;viewer.showModal()}
+}
+viewer.onclick=()=>viewer.close()
+</script>
+</html>
