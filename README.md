@@ -8,7 +8,11 @@ I want the player to know what the knight is carrying just by looking at his sil
 
 ## From Meshy to Unity
 
-I started with a character generated in [Meshy](https://www.meshy.ai/) and brought the rigged model into Unity. The difficult part was getting the equipment to move with the body. A run that looked natural in a shirt pushed the forearms through the shoulder plates in heavy armor. I adjusted the elbow bend during the stride and checked it from both sides.
+I used [Meshy](https://www.meshy.ai/) to create the base character and separate equipment pieces, including the swords, shield, cowl and cape.
+
+![The base character in Meshy beside textured and untextured equipment models](images/meshy-workflow.webp)
+
+Once I brought the rigged character into Unity, the challenge was getting the equipment to move with the body. A run that looked natural in a shirt pushed the forearms through the shoulder plates in heavy armor. I adjusted the elbow bend during the stride and checked it from both sides.
 
 | Dawnward armor | Shield on the pack | Greatsword scabbard |
 | --- | --- | --- |
@@ -28,7 +32,7 @@ The combat studies above show the original training ground. The current practice
 
 ## Development notes
 
-Meshy helped me create 3D assets, Mixamo supplied base animations, and I used ChatGPT to help write and iterate on C# gameplay and animation code. These screenshots were captured in the Unity Editor.
+Meshy helped me create 3D assets, Mixamo supplied base animations, and I used ChatGPT to help write and iterate on C# gameplay and animation code. The gameplay screenshots were captured in the Unity Editor.
 
 **Next up** — Test combat timing against a moving opponent and profile the game on iPhone.
 
